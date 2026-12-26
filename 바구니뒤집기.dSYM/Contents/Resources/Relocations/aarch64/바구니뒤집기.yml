@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     "/Users/mintkite/c_study/바구니뒤집기"
+relocations:     []
+...
