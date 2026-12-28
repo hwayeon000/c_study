@@ -1,1 +1,2 @@
-t/c
+
+    for (int i = start; i < end;
