@@ -1,2 +1,3 @@
-
-    for (int i = start; i < end;
+t[0] == '\n') {
+        //     break;
+        // }
